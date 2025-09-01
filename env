@@ -1,0 +1,3 @@
+PAYSTACK_PUBLIC_KEY = pk_live_37c572730932ad4d495253ea03e2346f1f5b3aae
+PAYSTACK_SECRET_KEY = sk_live_a3b54b93adda7b63c4d63ceefd531b7e9bb22d6f
+BASE_URL = https://datastore4gh.vercel.app
